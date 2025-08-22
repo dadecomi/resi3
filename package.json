@@ -1,0 +1,22 @@
+{
+  "name": "resi-ticketing",
+  "version": "1.0.0",
+  "description": "Sistema ticketing resi alimentari (tablet-ready)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development nodemon server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-session": "^1.17.3",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.12",
+    "puppeteer": "^22.10.0",
+    "sanitize-filename": "^1.6.3",
+    "uuid": "^9.0.1"
+  }
+}
